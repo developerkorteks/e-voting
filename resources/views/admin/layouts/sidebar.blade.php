@@ -55,6 +55,9 @@
                                 <li class="nav-item">
                                     <a class="nav-link {{ request()->routeIs('admin.results') ? 'active' : '' }}" href="{{ route('admin.results') }}">Rekap &amp; Grafik</a>
                                 </li>
+                                <li class="nav-item">
+                                    <a class="nav-link {{ request()->routeIs('admin.transactions.*') ? 'active' : '' }}" href="{{ route('admin.transactions.index') }}">History Transaksi</a>
+                                </li>
                             </ul>
                         </div>
                     </li>

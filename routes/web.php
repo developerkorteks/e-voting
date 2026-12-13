@@ -6,6 +6,7 @@ use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AdminResultController;
 use App\Http\Controllers\AdminRoomController;
 use App\Http\Controllers\AdminTokenController;
+use App\Http\Controllers\AdminTransactionController;
 use App\Http\Controllers\RoomOrderController;
 use App\Http\Controllers\VoteController;
 use Illuminate\Support\Facades\Route;
@@ -34,4 +35,6 @@ Route::middleware(['admin'])->group(function () {
     Route::resource('/admin-rooms', AdminRoomController::class);
     Route::resource('/admin-tokens', AdminTokenController::class);
     Route::get('/admin-results', [AdminResultController::class, 'index'])->name('admin.results');
+    Route::get('/admin-transactions', [AdminTransactionController::class, 'index'])->name('admin.transactions.index');
+    Route::patch('/admin-transactions/{room}/toggle', [AdminTransactionController::class, 'toggleStatus'])->name('admin.transactions.toggle');
 });
