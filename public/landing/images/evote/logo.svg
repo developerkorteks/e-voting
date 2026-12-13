@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 44" width="190" height="44">
+  <rect x="2" y="4" width="36" height="36" rx="8" fill="#9FD456"/>
+  <rect x="10" y="13" width="20" height="3" rx="1.5" fill="#10271D"/>
+  <path d="M13 24.5L18 29.5L27.5 19.5" fill="none" stroke="#10271D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="0.4">E-VOTE<tspan fill="#9FD456">.</tspan></text>
+</svg>
